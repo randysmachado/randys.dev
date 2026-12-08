@@ -1,13 +1,26 @@
 {
   "livros": [
     {
-      "title": "O Alienista",
-      "date": "2026-09-30",
+      "title": "Aprendendo Inteligência",
+      "date": "2026-11-11",
       "status": "atual",
-      "author": "Machado de Assis"
+      "author": "Pierluigi Piazzi"
+    },
+    {
+      "title": "A Aposta",
+      "date": "2026-11-11",
+      "status": "concluido",
+      "author": "Anton Tchekhov"
     }
   ],
   "series": [
+    {
+      "title": "A Sete Palmos (Six Feet Under)",
+      "date": "2026-12-01",
+      "status": "atual",
+      "detail": "1 Temporada",
+      "url": "https://www.themoviedb.org/tv/1274-six-feet-under"
+    },
     {
       "title": "The Leftovers",
       "date": "2026-11-01",
@@ -31,6 +44,30 @@
     }
   ],
   "filmes": [
+    {
+      "title": "Tomorrowland: Um Lugar Onde Nada é Impossível",
+      "date": "2026-12-06",
+      "status": "concluido",
+      "url": "https://www.themoviedb.org/movie/336843-maze-runner-the-death-cure"
+    },
+    {
+      "title": "Maze Runner: Cura Mortal",
+      "date": "2026-12-06",
+      "status": "concluido",
+      "url": "https://www.themoviedb.org/movie/336843-maze-runner-the-death-cure"
+    },
+    {
+      "title": "Maze Runner: Prova de Fogo",
+      "date": "2026-12-05",
+      "status": "concluido",
+      "url": "https://www.themoviedb.org/movie/294254-maze-runner-the-scorch-trials"
+    },
+    {
+      "title": "Maze Runner: Correr ou Morrer",
+      "date": "2026-12-05",
+      "status": "concluido",
+      "url": "https://www.themoviedb.org/movie/198663-the-maze-runner"
+    },
     {
       "title": "Donnie Darko",
       "date": "2026-11-02",
@@ -78,7 +115,7 @@
     {
       "title": "Death Note",
       "date": "2026-11-05",
-      "status": "atual",
+      "status": "concluido",
       "url": "https://www.themoviedb.org/tv/13916-death-note"
     }
   ]
